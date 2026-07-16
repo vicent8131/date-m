@@ -1,0 +1,105 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
+.card {
+  max-width: 420px;
+  margin: 80px auto;
+  padding: 40px;
+  text-align: center;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  font-family: sans-serif;
+}
+
+.btn-row {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 24px;
+}
+
+.btn-row button {
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.btn-row button:first-child {
+  background: #ff3d77;
+  color: white;
+}
+
+.btn-row button:last-child {
+  background: #eee;
+  color: #555;
+}
+
+.continue-btn {
+  display: block;
+  margin: 24px auto 0;
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: bold;
+  background: #ff3d77;
+  color: white;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 8px 18px rgba(255, 61, 119, 0.3);
+}
+
+.continue-btn:hover {
+  transform: scale(1.05);
+}
+
+.continue-btn:active {
+  transform: scale(0.97);
+}
+
+select,
+input[type="time"] {
+  display: block;
+  margin: 16px auto;
+  padding: 12px 16px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 2px solid #ffe3ee;
+  background: white;
+  color: #3a2b3d;
+  outline: none;
+}
+
+select:focus,
+input[type="time"]:focus {
+  border-color: #ff3d77;
+}
